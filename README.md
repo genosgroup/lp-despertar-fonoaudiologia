@@ -7,6 +7,11 @@ como site estático na Turbo Cloud e servida em
 - **Conteúdo:** o `fonoaudiologia-salvador.html` do pacote aprovado
   `pacote-wordpress-despertar-v2.zip`, anexo da tarefa
   [[Despertar] Subir as 3 páginas novas do site](https://app.clickup.com/t/17tkuw63mv7).
+- **Ajustes de 12/2026:** a cliente pediu mudanças de texto e de estrutura (PDF "Ajustes no
+  site" e áudios sobre o processo de atendimento). Foram aplicados direto em `conteudo/`,
+  que passou a ser a fonte do texto: a equipe de acolhimento como primeiro contato,
+  anamnese com os pais, nota fiscal mensal, pedido médico, frequência das sessões e
+  WhatsApp. A comparação pixel a pixel abaixo vale para a versão anterior a eles.
 - **Prévia aprovada:** [Fonoaudiologia](https://claude.ai/artifact/WFW9bw3S6jkZ61Vkcmr7cc).
   A página gerada aqui foi comparada pixel a pixel com essa prévia, no celular (390 px)
   e no desktop (1280 px): sem diferença.
@@ -72,7 +77,7 @@ ou seja, para a principal. É o esperado.
 
 | Arquivo | O que é |
 | --- | --- |
-| `conteudo/pagina.html` e `conteudo/dsp-lp.css` | O HTML (o `fonoaudiologia-salvador.html` do pacote) e o CSS, **idênticos ao aprovado**. Não edite à mão |
+| `conteudo/pagina.html` e `conteudo/dsp-lp.css` | O HTML (que veio do `fonoaudiologia-salvador.html` do pacote) e o CSS. Desde 12/2026 os ajustes da cliente são feitos aqui. O CSS é igual nas três páginas |
 | `public/imagens/` | As 9 imagens do pacote que esta página usa, com os nomes originais |
 | `src/lib/site.ts` | Caminho, endereço e foto do topo desta página |
 | `src/lib/lead.ts` | Campos e validação do formulário. Aqui a pergunta é "Idade da criança" |

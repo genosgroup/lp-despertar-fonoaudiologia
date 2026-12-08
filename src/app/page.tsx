@@ -5,7 +5,7 @@ import { URL_DA_PAGINA } from "@/lib/site";
 // Title e description do LEIA-ME do pacote (tabela "Páginas, endereços e SEO").
 const TITULO = "Fonoaudiologia em Salvador para crianças · Despertar";
 const DESCRICAO =
-  "Fonoaudiologia para crianças na Pituba, Salvador. Uma primeira conversa para entender a fala do seu filho, com calma. Particular, com recibo para reembolso.";
+  "Fonoaudiologia para bebês e crianças na Pituba, Salvador: fala, amamentação, alimentação e respiração oral. Particular, com nota fiscal para reembolso.";
 
 // URLs absolutas: o basePath nao entra sozinho nos metadados.
 const IMAGEM_DE_COMPARTILHAMENTO = `${URL_DA_PAGINA}og-despertar-fono.jpg`;
